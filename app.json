@@ -25,6 +25,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "geminiKey": "AIzaSyDu_IhgbmAw_2vrL73V99_UMb6BgOsdB8g"
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
